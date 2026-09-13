@@ -1,0 +1,8 @@
+build/
+bin/
+*.exe
+*.obj
+*.pdb
+*.ilk
+.vs/
+.cache/
